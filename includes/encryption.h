@@ -6,6 +6,7 @@
 /*! 
  * \defgroup	encryption	Encryption
  * \brief 			Encryption functions.
+ * \details			This module provides functions for file encryption, key generation, and nonce generation.
  * @{
  */
 
