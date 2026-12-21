@@ -7,7 +7,7 @@
  * \defgroup	encryption	Encryption
  * \brief 			Encryption functions.
  * 
- * This module provides functions for file encryption, key generation, and nonce generation.
+ * \details This module provides functions for file encryption, key generation, and nonce generation.
  *
  * @{
  */
