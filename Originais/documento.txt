@@ -1,0 +1,84 @@
+ARQUIVO DE TESTE PARA LEITURA EM BLOCOS
+Este arquivo foi criado para testar fread() e fwrite() com um buffer de 1024 bytes.
+
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+ARQUIVO DE TESTE PARA LEITURA EM BLOCOS
+Este arquivo foi criado para testar fread() e fwrite() com um buffer de 1024 bytes.
+
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+ARQUIVO DE TESTE PARA LEITURA EM BLOCOS
+Este arquivo foi criado para testar fread() e fwrite() com um buffer de 1024 bytes.
+
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+ARQUIVO DE TESTE PARA LEITURA EM BLOCOS
+Este arquivo foi criado para testar fread() e fwrite() com um buffer de 1024 bytes.
+
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
+Cada bloco deve ser lido e gravado sem perder os dados anteriores. O programa deve continuar enquanto fread() retornar uma quantidade maior que zero. Os bytes lidos na última iteração também precisam ser gravados corretamente.
