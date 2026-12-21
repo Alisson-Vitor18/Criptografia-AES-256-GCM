@@ -26,6 +26,7 @@ var NAVTREE =
 [
   [ "CyberLab", "index.html", [
     [ "CyberLab Documentation", "index.html", "index" ],
+    [ "Topics", "topics.html", "topics" ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ]
     ] ]

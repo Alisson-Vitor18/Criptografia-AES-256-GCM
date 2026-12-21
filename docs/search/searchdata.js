@@ -1,21 +1,24 @@
 var indexSectionsWithContent =
 {
-  0: "cdeim",
-  1: "e",
-  2: "cdim"
+  0: "cdegim",
+  1: "g",
+  2: "e",
+  3: "cdim"
 };
 
 var indexSectionNames =
 {
   0: "all",
-  1: "files",
-  2: "pages"
+  1: "functions",
+  2: "groups",
+  3: "pages"
 };
 
 var indexSectionLabels =
 {
   0: "All",
-  1: "Files",
-  2: "Pages"
+  1: "Functions",
+  2: "Modules",
+  3: "Pages"
 };
 

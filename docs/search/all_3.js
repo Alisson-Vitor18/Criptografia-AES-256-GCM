@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['introduction_0',['Introduction',['../index.html#intro',1,'']]]
+  ['generates_5frandom_5fbytes_0',['generates_random_bytes',['../group__encryption.html#ga00455e7cc9e4f8169b71aef971a9cec0',1,'encryption.h']]]
 ];
