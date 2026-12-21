@@ -1,0 +1,13 @@
+/*!
+ * \mainpage CyberLab Documentation
+ *
+ * \section intro Introduction
+ *
+ * CyberLab is a laboratory project for studying cryptography
+ * and cybersecurity.
+ *
+ * \section modules Modules
+ *
+ * - Encryption
+ * - Decryption
+ */
