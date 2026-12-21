@@ -8,6 +8,6 @@
  *
  * \section modules Modules
  *
- * - Encryption
+ * - \ref encryption "Encryption"
  * - Decryption
  */
