@@ -1,6 +1,7 @@
 #ifndef ENCRYPTION_H
 #define ENCRYPTION_H
 
+#include <stdlib.h>
 #include <stdbool.h>
 
 /*! 
@@ -23,9 +24,26 @@
  * \retval 	true		Returns true on success.
  * \retval 	false		Returns false on failure.
  *
- * \sa				<a href="https://docs.openssl.org/master/man3/RAND_bytes/#notes">OpenSSL Documentation</a>
+ * \sa				<a href="https://docs.openssl.org/master/man3/RAND_bytes/#notes">OpenSSL Documentation.</a>
  * */
-bool generates_random_bytes(unsigned char *buf, int num);
+bool generates_random_bytes (unsigned char *buf, int num);
+
+/*!
+ * \brief			Encrypts a file.
+ *
+ * \details			Performs file encryption using the AES-256-GCM algorithm. The function receives a 256-bit cryptographic key and a 96-bit nonce, and uses the OpenSSL EVP API to perform the encryption. The generated authentication tag is appended to the ciphertext at the end of the output file.
+ * \param[in]	input_path 	Input file path.
+ * \param[in]   output_path	Output file path. 
+ * \param[in] 	key		Cryptographic key.
+ * \param[in]	iv 		Nonce (number used once).
+ *
+ * \retval	true 		Encryption completed successfully.
+ * \retval 	false 		Encryption failed.
+ *
+ * \sa 				<a href="https://docs.openssl.org/master/man3/EVP_EncryptInit/">OpenSSL Documentation.</a>
+ */
+bool encrypt_file (const char *input_path, const char *output_path, 
+			const unsigned char *key, const unsigned char *iv);
 
 /*! @} */
 
