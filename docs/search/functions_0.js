@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['encrypt_5ffile_0',['encrypt_file',['../group__encryption.html#gaea5f364ed8d44ff5c420e1668328af8a',1,'encrypt_file(const char *input_path, const char *output_path, const unsigned char *key, const unsigned char *iv):&#160;encryption.c'],['../group__encryption.html#gaea5f364ed8d44ff5c420e1668328af8a',1,'encrypt_file(const char *input_path, const char *output_path, const unsigned char *key, const unsigned char *iv):&#160;encryption.c']]]
+  ['decrypt_5ffile_0',['decrypt_file',['../group__decryption.html#ga010a95e39e8422765b359ca08ee86041',1,'decryption.h']]]
 ];
