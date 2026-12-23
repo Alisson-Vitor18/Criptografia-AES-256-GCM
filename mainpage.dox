@@ -9,5 +9,5 @@
  * \section modules Modules
  *
  * - \ref encryption "Encryption"
- * - Decryption
+ * - \ref decryption "Decryption"
  */
