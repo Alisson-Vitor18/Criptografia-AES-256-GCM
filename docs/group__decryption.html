@@ -128,9 +128,9 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <pre class="fragment">\brief          Decrypts a file.
 
-\details            Decrypts a file that was previously encrypted by the encrypt_file() function, using the AES-256-GCM algorithm.
-</pre><p>The function retrieves the nonce and authentication tag stored in the encrypted file, processes the ciphertext in blocks, and verifies the integrity and authenticity of the ciphertext during the finalization of the cryptographic operation. of the cryptographic operation.</p>
-<p>The recovered file should only be considered valid after the authentication tag is successfully verified. </p><pre class="fragment">\param[in]  input_path  Input file path.
+\details            Decrypts a file that was previously encrypted by the encrypt_file() function, using the AES-256-GCM algorithm. The function retrieves the nonce and authentication tag stored in the encrypted file, processes the ciphertext in blocks, and verifies the integrity and authenticity of the ciphertext during the finalization of the cryptographic operation. of the cryptographic operation. The recovered file should only be considered valid after the authentication tag is successfully verified.
+
+\param[in]  input_path  Input file path.
 \param[in]  output_path Output file path.
 \param[in]  key     256-bit cryptographic key.
 
