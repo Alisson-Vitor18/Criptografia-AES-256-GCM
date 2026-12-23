@@ -2,7 +2,7 @@ var indexSectionsWithContent =
 {
   0: "cdegim",
   1: "eg",
-  2: "e",
+  2: "de",
   3: "cdim"
 };
 
