@@ -158,13 +158,6 @@ bool encrypt_file (const char *input_path, const char *output_path, const unsign
 		status = false;
 		goto cleanup;
 	}
-
-	if (fputc ('\n', output_file) == EOF) {
-		ERROR_MSG ();
-		fprintf (stderr, "fputc() function failed. It wasn't possible to write all the data to the output file.\n");
-		status = false;
-		goto cleanup;
-	}
 	
 	// Buffer to store data in memory
 	unsigned char buffer[BUFFER_SIZE];
@@ -208,13 +201,6 @@ bool encrypt_file (const char *input_path, const char *output_path, const unsign
 	if (ferror(input_file) != 0) {
 		ERROR_MSG ();
 		fprintf (stderr, "fread() function failed, couldn't read the file properly.\n");
-		status = false;
-		goto cleanup;
-	}
-
-	if (fputc ('\n', output_file) == EOF) {
-		ERROR_MSG ();
-		fprintf (stderr, "fputc() function failed. It wasn't possible to write all the data to the output file.\n");
 		status = false;
 		goto cleanup;
 	}
